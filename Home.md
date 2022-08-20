@@ -1,0 +1,3 @@
+Welcome to the Discord-Bot wiki!
+
+I don't know what it means to have a wiki so I'll learn as I go....
